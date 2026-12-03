@@ -6,13 +6,14 @@ ENTRY = """BLACK-SKIN FIVE-POUND BANANA CAKE
 2. Beat butter+sugar 3 min, pale/fluffy; eggs in singly; vanilla.
 3. Mash bananas coarse (pea lumps); sift flour, baking powder, salt.
 4. Fold flour in 3 additions, alternating banana; stop at last streak.
-5. Level; bake 75–85 min till deep-gold/springy, edges pull from pan, skewer=moist crumbs, not wet batter (205°F/96°C).
-6. Cool 15 min in pan, unmould, wrap warm; slice tomorrow: custardy crumb, caramel edges.
-Variations: (a) brown butter, cool, fold 150 g pecans+1 tsp cinnamon. (b) fold 100 g coconut+zest of 2 limes; lime/icing-sugar glaze.
-Tips: moist—pull at moist crumbs, carryover finishes it; even rise—room-temp butter/eggs emulsify, not curdle; banana—black skins: starch turned sugar, aroma; yellow tastes merely sweet."""
+5. Level; bake 75–85 min till amber, centre springs, edges pull away, skewer=moist crumbs, not wet batter (205°F/96°C).
+6. Cool 15 min in pan, unmould, wrap; slice tomorrow: custardy crumb, caramel edges.
+Variations: (a) brown butter, cool, fold 150 g pecans+1 tsp cinnamon. (b) fold 100 g coconut+zest of 2 limes; lime glaze.
+Tips: moist—pull at moist crumbs, carryover finishes it; even rise—room-temp butter/eggs emulsify, not curdle; banana—roast in skins 15 min till black, sugars/aroma concentrate; yellow tastes merely sweet."""
 
 # Gate: ENTRY must stay within 1000 characters.
 # K1/K2 precision: named ingredients, lined pan, doneness signs.
+# K5: active banana tip (roast in skins) with reason.
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(ENTRY)
